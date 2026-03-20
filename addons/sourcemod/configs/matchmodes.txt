@@ -22,6 +22,51 @@
 		{
 			"name" "1v1 ZoneMod"
 		}
+	} 
+	"Tier1 ZM Configs"
+    {
+        "t1_zm"
+        {
+            "name" "Tier1 ZM"
+        }
+    }
+	"Super Vanilla Configs"
+    {
+        "svanilla"
+        {
+            "name" "Super Vanilla"
+        }
+        "sv3v3"
+        {
+            "name" "3v3 Super Vanilla"
+        }
+        "sv2v2"
+        {
+            "name" "2v2 Super Vanilla"
+        }
+        "sv1v1"
+        {
+            "name" "1v1 Super Vanilla"
+        }
+    }
+	"Hunters Configs"
+	{
+		"zonehunters"
+		{
+			"name" "ZoneHunters 2.9"
+		}
+		"zh3v3"
+		{
+			"name" "3v3 ZoneHunters"
+		}
+		"zh2v2"
+		{
+			"name" "2v2 ZoneHunters"
+		}
+		"zh1v1"
+		{
+			"name" "1v1 ZoneHunters"
+		}
 	}
 	"NeoMod Configs"
 	{
@@ -105,23 +150,12 @@
 			"name" "Apex 1.1.2"
 		}
 	}
-	"Hunters Configs"
-	{
-		"zonehunters"
-		{
-			"name" "ZoneHunters 2.9"
-		}
-		"zh3v3"
-		{
-			"name" "3v3 ZoneHunters"
-		}
-		"zh2v2"
-		{
-			"name" "2v2 ZoneHunters"
-		}
-		"zh1v1"
-		{
-			"name" "1v1 ZoneHunters"
-		}
-	}
+	"PracticeOgl Rework Configs"
+    {
+        "pr1v1"
+        {
+            "name" "1v1 PracticeOgl"
+        }
+    }
+	
 }
