@@ -2,14 +2,18 @@
 
 > [!IMPORTANT]
 > **Esta es una versión personalizada.**
-> El repositorio base y original pertenece a [SirPlease](https://github.com/SirPlease/L4D2-Competitive-Rework).
-> He realizado ajustes específicos de configuración y plugins para adaptarlos a las necesidades de mi servidor el cual está pensado en usarse en modalidades T1 o SuperVanilla para partidas públicas random, los cambios son:
+> El repositorio base y original pertenece a [SirPlease](https://github.com/SirPlease/L4D2-Competitive-Rework) y a sus contribudores.
+> He realizado ajustes específicos de configuración y plugins para adaptarlos a las necesidades de mi servidor el cual está pensado en usarse en las modalidades T1 o SuperVanilla para partidas públicas o privadas, los cambios son:
 > - Se añadió el comando 'sm_forcematch' en el archivo server1.cfg el cual arranca una modalidad sin tener que haber hecho '!match'.
-> - Sólo jugadores con privilegios admin pueden llamar la votación al lobby en las modalidades T1 y SuperVanilla.
 > - Sólo admins pueden ejecutar comandos como !match, !rmatch, !pause.
+> - Sólo admins pueden llamar la votación al lobby en las modalidades T1 y SuperVanilla.
+> - Sólo admins son inmunes ante el kickeo por un jugador común.
 > - Se agregó los plugins 'playerjoinMessage', 'advertisements' para las modalidades T1 y SuperVanilla.
 > - Se agregó el plugin 'restart_srcds_ifempty' el cual reinicia el servidor cuando todos los jugadores abandonan la partida.
-> - Se agregó el plugin christmasTree el cual puede ser activado en navidad.
+> - Se agregó el plugin 'christmasTree' el cual puede ser activado en navidad.
+> - Repositorio SuperVanilla : https://github.com/LpzGames/SuperVanilla.git
+> - Repositorio T1 : https://github.com/LpzGames/T1-ZM.git
+> - Repositorio Practiceogl : https://github.com/LpzGames/Practiceogl-Rework.git
 
 ---
 
