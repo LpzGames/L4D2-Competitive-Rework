@@ -23,13 +23,17 @@
     }
 	"2"
     {
-        "chat"        "Escribe !boss para ver el porcentaje de Tank/Witch"
+        "chat"        "Escribe !boss para ver el spawn de Tank/Witch"
     }
 	"3"
     {
-        "chat"        "No rage please :)"
+        "chat"        ""
     }
 	"4"
+    {
+        "chat"        ""
+    }
+    "5"
     {
         "chat"        ""
     }
